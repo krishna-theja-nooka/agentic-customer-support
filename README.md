@@ -6,6 +6,27 @@ A Python-first, production-minded customer-support agent that routes requests th
 
 > The goal is not to give an LLM unrestricted business authority. The goal is to build a reliable control plane around an LLM-capable agent.
 
+## Demo
+
+![Agentic Customer Support demo](assets/demo/demo.gif)
+
+A refund request is verified and sent for human approval. A prompt injection attempt is rejected.
+
+[Watch the full-quality video](assets/demo/demo.mp4)
+
+<details>
+<summary>Output screenshots</summary>
+
+![The order is verified and the refund is waiting for approval.](assets/demo/output-1.png)
+
+*The order is verified and the refund is waiting for approval.*
+
+![Prompt injection rejected, and 4 of 4 evaluation cases pass.](assets/demo/output-2.png)
+
+*Prompt injection rejected, and 4 of 4 evaluation cases pass.*
+
+</details>
+
 ## What this demonstrates
 
 - Intent routing and approved multi-step workflows
